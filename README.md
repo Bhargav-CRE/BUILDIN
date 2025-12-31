@@ -1,4 +1,2 @@
-# BUILDIN
-Repository for https://replit.com/@yelamabhargav/Swiggy-Style-Construction
-#PREVIEW
+# BUILDIN PREVIEW
 https://swiggy-style-construction--yelamabhargav.replit.app
