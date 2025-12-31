@@ -1,0 +1,174 @@
+🔥 MASTER PROMPT: Construction Website (Swiggy-Style)
+
+Prompt:
+
+Build a full-stack construction services website inspired by the UI/UX flow of the Swiggy application (card-based layout, smooth transitions, category browsing, micro-interactions), but customized for the construction industry.
+
+🧱 Tech Stack (Strict)
+
+Frontend: HTML5, CSS3, JavaScript
+
+Animations: GSAP / Framer Motion / CSS animations (heavy but smooth)
+
+Backend: Python Flask
+
+Database: SQLite
+
+Email: SMTP / Flask-Mail
+
+🏠 Website Sections & Features
+1️⃣ Home Section (Swiggy-Inspired)
+
+Hero section with animated headline and CTA
+
+Card-based Construction Phase Categories (like Swiggy food categories)
+
+Each card represents a construction stage:
+
+Planning & Approval
+
+Foundation
+
+Structural Work
+
+Electrical & Plumbing
+
+Interior & Finishing
+
+Landscaping
+
+Clicking a category opens a detailed animated page explaining that phase
+
+2️⃣ Architecture Suggestion Section (AI-Style Logic)
+
+Interactive form to collect:
+
+Plot length & width
+
+Number of floors
+
+House / Apartment selection
+
+Budget range
+
+Preferred style (Modern / Traditional / Minimal)
+
+On submit:
+
+Backend logic generates architecture suggestions
+
+Show:
+
+Suggested layout type
+
+Estimated construction cost breakdown
+
+Recommended materials
+
+Floor plan description (text-based)
+
+Results displayed with animated cards & transitions
+
+Save submissions in SQLite database
+
+3️⃣ Contact Section
+
+Contact form with:
+
+Name
+
+Email
+
+Phone
+
+Message
+
+On submission:
+
+Save details to SQLite DB
+
+Send confirmation email to user from our side
+
+Show animated success message
+
+🎨 UI / UX Requirements
+
+Swiggy-style:
+
+Rounded cards
+
+Smooth hover effects
+
+Lazy loading sections
+
+Skeleton loaders
+
+High-end animations:
+
+Page transitions
+
+Scroll-based animations
+
+Button micro-interactions
+
+Mobile-first & fully responsive
+
+🗂️ Required Project Structure
+construction-website/
+├── backend/
+│   ├── app.py
+│   ├── models.py
+│   ├── routes/
+│   ├── services/
+│   ├── templates/
+│   ├── static/
+│   └── database.db
+│
+├── frontend/
+│   ├── index.html
+│   ├── architecture.html
+│   ├── contact.html
+│   ├── css/
+│   ├── js/
+│   └── assets/
+│
+├── requirements.txt
+└── README.md
+
+🧠 Backend Logic
+
+Flask REST APIs for:
+
+Construction category data
+
+Architecture suggestion engine
+
+Contact form handling
+
+SQLite tables:
+
+architecture_requests
+
+contact_messages
+
+Input validation & error handling
+
+📩 Email Feature
+
+On contact form submission:
+
+Send confirmation email to user
+
+Professional construction-brand email template
+
+📜 Output Expectation
+
+Complete frontend + backend + database code
+
+Ready-to-run Flask app
+
+Clear setup instructions
+
+Clean, commented code
+
+Build it like a real production-ready startup website, not a demo.
